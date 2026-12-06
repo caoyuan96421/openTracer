@@ -1,0 +1,5 @@
+# Runtime dependencies (same as pyproject.toml). For development: pip install -e .[dev]
+numpy>=2.0
+numba>=0.60
+PySide6>=6.6
+pyqtgraph>=0.13

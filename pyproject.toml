@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opentracer"
+dynamic = ["version"]
+description = "Monte Carlo electron scattering simulator producing LPSF point spread functions for e-beam lithography"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.0",
+    "numba>=0.60",
+    "PySide6>=6.6",
+    "pyqtgraph>=0.13",
+]
+keywords = ["electron beam lithography", "monte carlo", "point spread function", "proximity effect"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Environment :: X11 Applications :: Qt",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/caoyuan96421/openTracer"
+
+[project.scripts]
+opentracer = "opentracer.cli:main"
+
+[project.gui-scripts]
+opentracer-gui = "opentracer.gui:main"
+
+[tool.setuptools]
+packages = ["opentracer"]
+
+[tool.setuptools.dynamic]
+version = { attr = "opentracer.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

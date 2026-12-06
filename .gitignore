@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# numba compilation cache
+*.nbi
+*.nbc
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# simulation outputs and local data
+*.lpsf
+*.npz
+materials_user.json
+
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
